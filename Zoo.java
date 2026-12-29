@@ -5,5 +5,6 @@ public class Zoo
 		System.out.println("Wlcome to ZOO");
 		Zebra zebra = new Zebra();
 		Hippo hippo = new Hippo();
+		Giraffe giraffe = new Giraffe();
 	}
 }
